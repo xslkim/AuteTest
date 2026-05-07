@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import anthropic, pyautogui, PIL; print\\(''依赖OK''\\)\")",
+      "Bash(python3 -c \"import anthropic, pyautogui, PIL; print\\(''依赖OK''\\)\")",
+      "Bash(where py:*)",
+      "Bash(py --version)",
+      "Bash(py -c \"import anthropic, pyautogui, PIL; print\\(''所有依赖已就绪''\\)\")",
+      "Bash(py -m pip install anthropic pyautogui pillow)"
+    ]
+  }
+}
